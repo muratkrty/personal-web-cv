@@ -1,0 +1,85 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% root.tex - IEEE conference paper (ieeeconf class)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[letterpaper, 10 pt, conference]{ieeeconf}  % Comment this line out if you need a4paper
+%\documentclass[a4paper, 10pt, conference]{ieeeconf}      % Use this line for a4 paper
+
+\IEEEoverridecommandlockouts                              % Needed for the \thanks command
+\overrideIEEEmargins                                      % Needed to meet printer requirements
+
+\usepackage{graphicx}                                     % for \includegraphics (PNG, JPG, PDF figures)
+
+\title{\LARGE \bf
+Title of the Paper*
+}
+
+\author{Albert Author$^{1}$, Bernard D. Researcher$^{2}$ and Carla Contributor$^{1}$% <-this % stops a space
+\thanks{*This work was not supported by any organization}% <-this % stops a space
+\thanks{$^{1}$Albert Author and Carla Contributor are with the Department of Electrical Engineering,
+        Example University, 1234 Sample Street, Springfield, 12345 USA
+        {\tt\small \{albert.author, carla.contributor\}@example.edu}}%
+\thanks{$^{2}$Bernard D. Researcher is with the Institute for Applied Research,
+        Example Institute of Technology, 5678 Demo Avenue, Metropolis, 67890 USA
+        {\tt\small b.d.researcher@example-tech.org}}%
+}
+
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{abstract}
+
+Write the abstract here.
+
+\end{abstract}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{INTRODUCTION}
+
+This paragraph shows how content, figures and references are written. A figure is placed with the
+\texttt{figure} environment and referred to in the text as Fig.~\ref{fig:example}; a citation is
+written as \verb|\cite{key}| once \texttt{bibtex-file.bib} has an entry with that key.
+
+\begin{figure}[thpb]
+  \centering
+  \includegraphics[width=0.9\columnwidth]{example-figure}
+  \caption{Example figure. The image file \texttt{example-figure.png} sits next to \texttt{root.tex};
+           in this editor it is loaded with the Images\ldots{} button.}
+  \label{fig:example}
+\end{figure}
+
+\section{PROCEDURE FOR PAPER SUBMISSION}
+
+\section{MATH}
+
+A numbered equation is written with the \texttt{equation} environment and referred to in the text
+as (\ref{eq:example}):
+
+\begin{equation}
+  E = mc^{2}
+  \label{eq:example}
+\end{equation}
+
+\section{USING THE TEMPLATE}
+
+\section{CONCLUSIONS}
+
+\section*{APPENDIX}
+
+\section*{ACKNOWLEDGMENT}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\nocite{*}                        % list every entry of bibtex-file.bib; remove once you \cite{} things
+\bibliographystyle{IEEEtran}
+\bibliography{bibtex-file}
+
+
+\end{document}
